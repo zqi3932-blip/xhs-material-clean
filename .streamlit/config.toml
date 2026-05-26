@@ -1,0 +1,5 @@
+[client]
+locale = "zh-CN"
+
+[server]
+headless = true
